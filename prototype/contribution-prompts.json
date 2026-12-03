@@ -1,0 +1,8 @@
+[
+  {"id": "next", "text": "What should we do next?"},
+  {"id": "minute", "text": "Give me a minute to think."},
+  {"id": "corner", "text": "I will wait by the corner."},
+  {"id": "early", "text": "Can we take the early train?"},
+  {"id": "light", "text": "Could you turn off the light?"},
+  {"id": "quiet", "text": "Stay still without mouthing any words."}
+]
